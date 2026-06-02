@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Food Cart</title>
+    <link rel="stylesheet" href="foodcart.css">
+</head>
+<body>
+
+    <h1>Food Cart</h1>
+    <header>
+        <h2 class="logo"><span></h2>
+        <nav class="navigation">
+            <a href="#HOME">HOME</a>
+            <a href="#ABOUT">ABOUT</a>
+            <a href="#SERVICE">SERVICE</a>
+            <a href="#MENU">MENU</a>
+            <a href="#contact">Contact</a>
+            <a href="#BOOK A TABLE"></a>
+        </nav>
+      
+    </header>
+
+
+    <div class="container">
+
+        <div class="food">
+            <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?q=80&w=800" alt="Burger">
+            <h2>Burger</h2>
+            <p>Price: ₹120</p>
+            <button onclick="addToCart('Burger',120)">Add to Cart</button>
+        </div>
+
+        <div class="food">
+            <img src="https://images.unsplash.com/photo-1604382354936-07c5d9983bd3?q=80&w=800" alt="Pizza">
+            <h2>Pizza</h2>
+            <p>Price: ₹250</p>
+            <button onclick="addToCart('Pizza',250)">Add to Cart</button>
+        </div>
+
+        <div class="food">
+            <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?q=80&w=800" alt="Pasta">
+            <h2>Pasta</h2>
+            <p>Price: ₹180</p>
+            <button onclick="addToCart('Pasta',180)">Add to Cart</button>
+        </div>
+
+    </div>
+
+    <div class="cart">
+        <h2>Cart Items</h2>
+        <ul id="cart-items"></ul>
+
+        <h3>Total: ₹<span id="total">0</span></h3>
+    </div>
+
+    <script src="foodcart.js"></script>
+
+</body>
+</html>
